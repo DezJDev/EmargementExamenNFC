@@ -143,6 +143,3 @@ flutter run
 ```
 
 > L'application nécessite un appareil avec NFC activé pour le scan des cartes.
-
-__**Vidéo de présentation :**__
-["Vidéo de présentation"](/public/presentation_video.mp4)
